@@ -1,0 +1,11 @@
+{
+  "name": "congxiaoxue",
+  "version": "1.0.0",
+  "description": "洋葱学园竞品用户研究 · 数据新闻叙事网页",
+  "scripts": {
+    "start": "serve . -p ${PORT:-3000} --no-clipboard"
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
